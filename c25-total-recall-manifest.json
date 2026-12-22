@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/c25-build",
+  "stack": [
+    ".json(6)",
+    ".html(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "C25 Confirmed Script",
+  "file_count": 23,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-build/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build-bash/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build-broccoli/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build-fixer-agent/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build-memoria/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build-precedence-dossier/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-build/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/current/README.c25.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/current/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/agentik/current/docs/README.md"
+  ],
+  "synced_at": "2026-12-21T21:17:27.973249"
+}
